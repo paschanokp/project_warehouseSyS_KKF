@@ -1,0 +1,146 @@
+.page-container {
+  width: 100%;
+  max-width: 1000px; 
+  margin: 0 auto;
+  font-family: 'Sarabun', sans-serif; 
+  border: 1px solid #000;
+  padding-bottom: 20px;
+}
+
+
+.report-header {
+  background-color: #D35400; 
+  color: white;
+  padding: 10px;
+  border-bottom: 2px solid #000;
+}
+
+.report-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
+.filter-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  align-items: flex-start;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.input-group label {
+  font-weight: bold;
+  min-width: 150px;
+}
+
+.inputs input {
+  padding: 5px;
+  width: 150px;
+}
+
+.label-sub {
+  font-size: 12px;
+  color: #555;
+  margin-left: 5px;
+}
+
+
+.btn-show {
+  padding: 10px 30px;
+  background-color: white;
+  border: 1px solid #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-show:hover {
+  background-color: #f0f0f0;
+}
+
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.report-table th, .report-table td {
+  border: 1px solid #000;
+  padding: 5px;
+  vertical-align: top;
+}
+
+.report-table th {
+  background-color: white;
+  text-align: center;
+}
+
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.footer-row td {
+  font-weight: bold;
+  background-color: #fff;
+}
+
+
+.bottom-actions {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 10px;
+  margin-top: 20px;
+  padding-right: 20px;
+}
+
+.bottom-actions button {
+  padding: 5px 20px;
+  border: 1px solid #000;
+  background-color: white;
+  cursor: pointer;
+  min-width: 80px;
+}
+
+
+@media print {
+
+  .no-print {
+    display: none !important;
+  }
+
+
+  @page {
+    size: A4 landscape; 
+    margin: 1cm;
+  }
+
+  .page-container {
+    border: none; 
+    width: 100%;
+    max-width: none;
+  }
+
+
+  .report-header {
+    background-color: #D35400 !important;
+    -webkit-print-color-adjust: exact; 
+    print-color-adjust: exact;
+  }
+  
+
+  input {
+    border: none;
+    background: transparent;
+  }
+  
+  .label-sub {
+      display: none; 
+  }
+}

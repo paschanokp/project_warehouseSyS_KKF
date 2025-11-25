@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE `d_order` MODIFY `ord_date` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+    MODIFY `fin_date` DATETIME(3) NULL;
